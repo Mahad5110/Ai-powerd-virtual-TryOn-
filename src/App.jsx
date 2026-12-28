@@ -7,7 +7,7 @@ import ForgotPassword from "./pages/ForgotPassword";
 import ResetPassword from "./pages/ResetPassword";
 import Catalog from "./pages/Catalog";
 import ProductDetails from "./pages/ProductDetails";
-import ShoeTryOn from "./pages/ShoeTryOn";
+import TryOn from "./pages/TryOn";
 
 import { getCurrentUser } from "./api";
 import { getProductById } from "./data/products";
@@ -118,9 +118,9 @@ export default function App() {
   }
 
   // 2. Shoe Virtual Try-On
-  if (pathname === "/shoe-try-on") {
+  if (pathname === "/shoe-try-on" || pathname === "/try-on") {
     return (
-      <ShoeTryOn
+      <TryOn productId={new URLSearchParams(window.location.search).get("product")}
         user={user}
         onLogout={handleLogout}
         onHome={() => {

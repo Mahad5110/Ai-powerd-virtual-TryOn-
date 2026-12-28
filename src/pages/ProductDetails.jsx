@@ -39,7 +39,7 @@ function ProductDetails({ product, onLogin, onSignup, user, onLogout }) {
     .slice(0, 3);
 
   const handleTryOn = () => {
-    window.location.href = "/shoe-try-on";
+    window.location.href = "/try-on?product=" + encodeURIComponent(product.id);
   };
 
   return (

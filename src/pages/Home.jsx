@@ -7,21 +7,21 @@ const products = [
     name: "Watches",
     description: "Find your perfect timepiece",
     image:
-      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=700&q=85",
+      "/catalog/longines-master-collection.webp",
     className: "watch-card",
   },
   {
     name: "Bags",
     description: "Discover your signature style",
     image:
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85",
+      "/catalog/heshe-women's-leather-bag.webp",
     className: "bag-card",
   },
   {
     name: "Footwear",
     description: "Step into the right fit",
     image:
-      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=85",
+      "/catalog/nike-air-jordan-1-red-and-black.webp",
     className: "shoes-card",
   },
 ];

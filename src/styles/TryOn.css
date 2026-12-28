@@ -1,0 +1,183 @@
+.studio {
+  max-width: 1100px;
+  margin: auto;
+  padding: 4vw;
+  color: #222;
+  font: 16px/1.5 system-ui;
+}
+.studio a {
+  color: inherit;
+}
+.studio h1 {
+  font-size: clamp(32px, 5vw, 62px);
+  letter-spacing: -0.05em;
+  margin: 20px 0;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr);
+  gap: 32px;
+}
+.studio aside {
+  background: #f6f5f1;
+  border-radius: 20px;
+  padding: 24px;
+  align-self: start;
+  min-width: 0;
+}
+.studio label {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0;
+  font-weight: 600;
+}
+.studio input {
+  width: 100%;
+  accent-color: #285646;
+}
+.studio select,
+.studio button,
+.stage label {
+  font: inherit;
+  background: #193d32;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+}
+.studio select {
+  width: 100%;
+}
+.studio button[aria-pressed="true"] {
+  background: #ad542b;
+}
+.stage {
+  position: relative;
+  border-radius: 20px;
+  background: #ebeae4;
+  overflow: hidden;
+}
+.stage label {
+  display: block;
+  text-align: center;
+  margin: 0;
+  padding: 100px 12px;
+}
+.stage input {
+  display: block;
+  max-width: 220px;
+  margin: 16px auto;
+}
+.stage img {
+  display: block;
+  width: 100%;
+}
+.stage .piece {
+  position: absolute;
+  background: transparent;
+  padding: 0;
+  touch-action: none;
+  cursor: grab;
+  filter: drop-shadow(1px 3px 3px #0005);
+}
+.piece .cutout {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.5;
+  display: block;
+  width: 100%;
+  pointer-events: none;
+}
+.piece:hover,
+.piece:focus {
+  outline: 1px dashed white;
+}
+@media (max-width: 720px) {
+  .workspace {
+    grid-template-columns: 100%;
+    gap: 12px;
+  }
+}
+
+.studio .selected-product {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+.studio aside strong {
+  display: block;
+  margin: 6px 0 14px;
+  text-align: center;
+}
+.cutout img {
+  position: absolute;
+  max-width: none;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.stage .piece:has(.wrapped-watch) {
+  filter: none;
+}
+.wrapped-watch {
+  display: block;
+  width: 106%;
+  max-width: none;
+  margin-left: -3%;
+  height: auto;
+  pointer-events: none;
+}
+.piece .Bags {
+  aspect-ratio: 2/3;
+}
+.Bags img {
+  display: none;
+}
+.Bags canvas {
+  display: block;
+  width: 100%;
+}
+.piece .Footwear {
+  aspect-ratio: 0.56;
+}
+.Footwear img {
+  width: 332%;
+  transform: translateY(-50%);
+}
+.camera-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.camera-controls button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.stage video {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 1px;
+}
+.stage.mirrored {
+  transform: scaleX(-1);
+}
+.stage .piece:disabled {
+  pointer-events: none;
+  opacity: 1;
+}
+.preview-status {
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  background: #edf3ef;
+  border-radius: 12px;
+}
+.preview-status p {
+  margin: 0;
+}
+.preview-status button {
+  margin-top: 10px;
+}
